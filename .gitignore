@@ -1,0 +1,5 @@
+# Run logs contain client CRM IDs and email addresses. Never commit them.
+logs/
+
+__pycache__/
+*.pyc
